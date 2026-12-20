@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/%E8%AE%A2%E9%98%85%E6%A0%BC%E5%BC%8F-Clash%20%7C%20Xray%20%7C%20sing--box%20%7C%20URI-6C7A89" alt="订阅格式">
   <img src="https://img.shields.io/badge/%E5%8D%8F%E8%AE%AE-10%20%E7%A7%8D-2E8B57" alt="协议">
   <img src="https://img.shields.io/badge/runtime-native%2C%20no%20WebView-555555" alt="原生运行时">
-  <img src="https://img.shields.io/badge/license-GPL--3.0--or--later-2E8B57" alt="许可证">
+  <img src="https://img.shields.io/badge/license-MITNC--1.0-2E8B57" alt="许可证">
   <img src="https://img.shields.io/github/v/release/qzh200/ipscan?include_prereleases&sort=semver" alt="Release">
 </p>
 
@@ -277,13 +277,7 @@ go build -o ipscan.exe ./cmd/ipscan
 
 Copyright (C) 2026 跨越星轨的客 (GitHub: [@qzh200](https://github.com/qzh200))
 
-本项目以 **GNU General Public License v3.0 or later**（GPL-3.0-or-later）发布，
+本项目采用 [MITNC-1.0 许可证](LICENSE)（MIT + NO CLAUDE）发布，
 完整许可证文本见 [LICENSE](LICENSE)。
-
-你可以自由使用、修改和分发本软件，包括商业使用；但分发时必须：
-
-- 提供完整源代码，衍生作品同样以 GPL-3.0-or-later 授权；
-- 保留版权声明与许可证文本；
-- 说明你做出的修改。
 
 本软件按“现状”提供，不附带任何明示或默示担保。

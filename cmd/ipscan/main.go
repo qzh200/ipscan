@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 // Copyright (C) 2026 跨越星轨的客 (qzh200)
 
 // Command ipscan opens the node quality inspector.
